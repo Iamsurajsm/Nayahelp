@@ -1,4 +1,4 @@
-name: RDP
+name: nayahelp
 
 
 on:
@@ -56,7 +56,7 @@ jobs:
 
       - name: Create RDP User with Secure Password
 
-        run: |
+        run: |Suraj.9558
 
           Add-Type -AssemblyName System.Security
 
@@ -166,7 +166,7 @@ jobs:
 
      
 
-      - name: Verify RDP Accessibility
+      - name: Verify NAYAHELP Accessibility
 
         run: |
 
